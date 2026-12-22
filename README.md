@@ -1,3 +1,18 @@
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📌 <a href="https://github.com/wassamk/Algolens">Algolens</a></h3>
+      <p>This repository is initialized for AlgoLens. It is a webapp that will be able to visualise how algorithms in Computer Science and AI/ML work.</p>
+      <p><sub>TypeScript · ⭐ <!--algolens-stars-->0<!--/--></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📌 <a href="https://github.com/wassamk/ChatApp">ChatApp</a></h3>
+      <p>A simple texting app that allows you to chat in realtime and share pictures online with your friends. You can change your profile pic too.</p>
+      <p><sub>TypeScript · ⭐ <!--chatapp-stars-->0<!--/--></sub></p>
+    </td>
+  </tr>
+</table>
+
 <img src="./assets/hero.svg" width="100%" alt="Wassam Khan, @wassamk, Techxican">
 
 <h1 align="center">Wassam Khan</h1>
