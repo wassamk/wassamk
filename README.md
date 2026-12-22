@@ -9,9 +9,9 @@
 <table>
   <tr>
     <td align="center"><strong><!--followers-->6<!--/--></strong><br><sub>Followers</sub></td>
-    <td align="center"><strong><!--repos-->9<!--/--></strong><br><sub>Repositories</sub></td>
+    <td align="center"><strong><!--repos-->11<!--/--></strong><br><sub>Repositories</sub></td>
     <td align="center"><strong><!--stars-->0<!--/--></strong><br><sub>Stars</sub></td>
-    <td align="center"><strong><!--contributions-->44<!--/--></strong><br><sub>Contributions</sub></td>
+    <td align="center"><strong><!--contributions-->50<!--/--></strong><br><sub>Contributions</sub></td>
   </tr>
 </table>
 
