@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 352" width="1168" height="352" role="img" aria-label="0 stars, 44 contributions, 9 repos, 6 followers" font-family="'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes show{from{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{50%{transform:translateX(60px)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) backwards}
+.show{animation:show .6s ease-out backwards}
+.blink{animation:blink 1.2s steps(1) infinite}
+.drift{animation:drift 9s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#12473a"/><stop offset=".5" stop-color="#164a40"/><stop offset="1" stop-color="#1d5a4b"/></linearGradient>
+<radialGradient id="g1"><stop stop-color="#36b48b" stop-opacity="0.8"/><stop offset="1" stop-color="#36b48b" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop stop-color="#20777a" stop-opacity="0.75"/><stop offset="1" stop-color="#20777a" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop stop-color="#31609f" stop-opacity="0.9"/><stop offset="1" stop-color="#31609f" stop-opacity="0"/></radialGradient><radialGradient id="g4"><stop stop-color="#3a4f7c" stop-opacity="0.7"/><stop offset="1" stop-color="#3a4f7c" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1168" height="352" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="1168" height="352" fill="url(#bg)"/>
+<g class="drift"><ellipse cx="205" cy="35" rx="210" ry="127" fill="url(#g1)"/></g>
+<ellipse cx="880" cy="70" rx="380" ry="158" fill="url(#g2)"/>
+<ellipse cx="790" cy="352" rx="330" ry="106" fill="url(#g3)"/>
+<ellipse cx="1168" cy="299" rx="200" ry="148" fill="url(#g4)"/></g>
+<rect x="1" y="1" width="1166" height="350" rx="25" fill="none" stroke="#2a8a6c" stroke-width="2"/>
+<rect x="37" y="35" width="1092" height="280" rx="28" fill="#04100f" fill-opacity="0.72" stroke="#2a8a6c" stroke-width="2"/><text x="61" y="84" font-size="37" fill="#ccffec" font-weight="900" letter-spacing="-.6">Profile Signal</text><text x="64" y="113" font-size="18.5" fill="#5eeabf" font-weight="700" letter-spacing="1">Live GitHub stats, refreshed daily</text><circle class="blink" cx="1101" cy="55" r="6" fill="#2fb592"/><rect x="46" y="124" width="246" height="166" rx="26" fill="#04100f" fill-opacity="0.6" stroke="#2a8a6c" stroke-width="2"/><text x="76" y="171" font-size="19" fill="#5eeabf" font-weight="700" letter-spacing=".6">Stars</text><text x="76" y="224" font-size="46" fill="#5eeabf" font-weight="800" >0</text><rect x="76" y="252" width="185" height="10" rx="5" fill="#fff" fill-opacity=".12"/><rect class="bar" style="animation-delay:0.00s" x="76" y="252" width="15" height="10" rx="5" fill="#5eeabf"/><rect x="323" y="124" width="246" height="166" rx="26" fill="#04100f" fill-opacity="0.6" stroke="#2a8a6c" stroke-width="2"/><text x="353" y="171" font-size="19" fill="#5eeabf" font-weight="700" letter-spacing=".6">Contributions</text><text x="353" y="224" font-size="46" fill="#9a63f0" font-weight="800" >44</text><rect x="353" y="252" width="185" height="10" rx="5" fill="#fff" fill-opacity=".12"/><rect class="bar" style="animation-delay:0.15s" x="353" y="252" width="185" height="10" rx="5" fill="#9a63f0"/><rect x="600" y="124" width="246" height="166" rx="26" fill="#04100f" fill-opacity="0.6" stroke="#2a8a6c" stroke-width="2"/><text x="630" y="171" font-size="19" fill="#5eeabf" font-weight="700" letter-spacing=".6">Repos</text><text x="630" y="224" font-size="46" fill="#5b86f5" font-weight="800" >9</text><rect x="630" y="252" width="185" height="10" rx="5" fill="#fff" fill-opacity=".12"/><rect class="bar" style="animation-delay:0.30s" x="630" y="252" width="38" height="10" rx="5" fill="#5b86f5"/><rect x="877" y="124" width="246" height="166" rx="26" fill="#04100f" fill-opacity="0.6" stroke="#2a8a6c" stroke-width="2"/><text x="907" y="171" font-size="19" fill="#5eeabf" font-weight="700" letter-spacing=".6">Followers</text><text x="907" y="224" font-size="46" fill="#45d6e3" font-weight="800" >6</text><rect x="907" y="252" width="185" height="10" rx="5" fill="#fff" fill-opacity=".12"/><rect class="bar" style="animation-delay:0.45s" x="907" y="252" width="25" height="10" rx="5" fill="#45d6e3"/>
+</svg>

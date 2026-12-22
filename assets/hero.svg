@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 324" width="1168" height="324" role="img" aria-label="Wassam Khan, @wassamk, Techxican" font-family="'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<style>
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes show{from{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{50%{transform:translateX(60px)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) backwards}
+.show{animation:show .6s ease-out backwards}
+.blink{animation:blink 1.2s steps(1) infinite}
+.drift{animation:drift 9s ease-in-out infinite}
+.draw{stroke-dasharray:1;animation:draw 1.6s ease-out backwards}@keyframes draw{from{stroke-dashoffset:1}}.orbit{transform-origin:998px 158px;animation:orbit 14s linear infinite}@keyframes orbit{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#12473a"/><stop offset=".5" stop-color="#164a40"/><stop offset="1" stop-color="#1d5a4b"/></linearGradient>
+<radialGradient id="g1"><stop stop-color="#36b48b" stop-opacity="0.8"/><stop offset="1" stop-color="#36b48b" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop stop-color="#20777a" stop-opacity="0.75"/><stop offset="1" stop-color="#20777a" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop stop-color="#31609f" stop-opacity="0.9"/><stop offset="1" stop-color="#31609f" stop-opacity="0"/></radialGradient><radialGradient id="g4"><stop stop-color="#3a4f7c" stop-opacity="0.7"/><stop offset="1" stop-color="#3a4f7c" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1168" height="324" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="1168" height="324" fill="url(#bg)"/>
+<g class="drift"><ellipse cx="205" cy="32" rx="210" ry="117" fill="url(#g1)"/></g>
+<ellipse cx="880" cy="65" rx="380" ry="146" fill="url(#g2)"/>
+<ellipse cx="790" cy="324" rx="330" ry="97" fill="url(#g3)"/>
+<ellipse cx="1168" cy="275" rx="200" ry="136" fill="url(#g4)"/></g>
+<rect x="1" y="1" width="1166" height="322" rx="25" fill="none" stroke="#2a8a6c" stroke-width="2"/>
+<rect x="35" y="35" width="1098" height="254" rx="28" fill="#04100f" fill-opacity="0.72" stroke="#2a8a6c" stroke-width="2"/>
+<clipPath id="a"><circle cx="130" cy="126" r="60"/></clipPath>
+<circle cx="130" cy="126" r="60" fill="#eeeeec"/><g clip-path="url(#a)" fill="#d2c56b"><rect x="77.5" y="74" width="21.3" height="21.3"/><rect x="98.5" y="74" width="21.3" height="21.3"/><rect x="140.5" y="74" width="21.3" height="21.3"/><rect x="161.5" y="74" width="21.3" height="21.3"/><rect x="98.5" y="95" width="21.3" height="21.3"/><rect x="140.5" y="95" width="21.3" height="21.3"/><rect x="98.5" y="116" width="21.3" height="21.3"/><rect x="119.5" y="116" width="21.3" height="21.3"/><rect x="140.5" y="116" width="21.3" height="21.3"/></g>
+<circle cx="130" cy="126" r="64" fill="none" stroke="#2fb592" stroke-width="3"/>
+<path d="M226 101Q392 51 557 104" fill="none" stroke="#2fb592" stroke-opacity=".5" stroke-width="2" pathLength="1" class="draw"/>
+<circle cx="998" cy="158" r="42" fill="none" stroke="#2fb592" stroke-opacity=".15" stroke-width="2"/>
+<g class="orbit"><circle cx="1063" cy="119" r="6" fill="#2fb592" fill-opacity=".8"/></g>
+<text x="226" y="93" font-size="16" fill="#5eeabf" font-weight="800" letter-spacing="3.4">@wassamk</text>
+<text x="225" y="165" font-size="60" fill="#ccffec" font-weight="900" letter-spacing="-1.5">Wassam Khan</text>
+<text x="228" y="202" font-size="21" fill="#5eeabf" font-weight="500" >Techxican</text><rect x="61" y="225" width="150" height="38" rx="19" fill="#5a7a78" fill-opacity="0.3" stroke="#2a8a6c" stroke-width="2"/><text x="82" y="251" font-size="17" fill="#ccffec" font-weight="700" >TypeScript</text><rect x="232" y="225" width="150" height="38" rx="19" fill="#5a7a78" fill-opacity="0.3" stroke="#2a8a6c" stroke-width="2"/><text x="253" y="251" font-size="17" fill="#ccffec" font-weight="700" >JavaScript</text><rect x="403" y="225" width="150" height="38" rx="19" fill="#5a7a78" fill-opacity="0.3" stroke="#2a8a6c" stroke-width="2"/><text x="424" y="251" font-size="17" fill="#ccffec" font-weight="700" >CSS</text><rect x="574" y="225" width="150" height="38" rx="19" fill="#5a7a78" fill-opacity="0.3" stroke="#2a8a6c" stroke-width="2"/><text x="595" y="251" font-size="17" fill="#ccffec" font-weight="700" >HTML</text>
+</svg>

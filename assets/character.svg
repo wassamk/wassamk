@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 257" width="784" height="514" role="img" aria-label="Pixel character of Wassam Khan">
+<style>.scan{animation:s 4.5s ease-in-out infinite}@keyframes s{0%{transform:translateX(-160px)}70%,to{transform:translateX(420px)}}
+.in{animation:i 1.4s ease-out backwards}@keyframes i{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="p" width="5.08" height="5.08" x="45" y="28" patternUnits="userSpaceOnUse"><rect width="5.08" height="5.08" fill="#000"/><circle cx="2.54" cy="2.54" r="1.9" fill="#fff"/></pattern>
+<mask id="m"><g fill="url(#p)"><rect x="45" y="28" width="61.3" height="42.3"/><rect x="106" y="28" width="61.3" height="42.3"/><rect x="228" y="28" width="61.3" height="42.3"/><rect x="289" y="28" width="61.3" height="42.3"/><rect x="106" y="70" width="61.3" height="42.3"/><rect x="228" y="70" width="61.3" height="42.3"/><rect x="106" y="112" width="61.3" height="42.3"/><rect x="167" y="112" width="61.3" height="42.3"/><rect x="228" y="112" width="61.3" height="42.3"/></g></mask>
+<linearGradient id="l"><stop stop-color="#fffbd0" stop-opacity="0"/><stop offset=".5" stop-color="#fffbd0" stop-opacity=".85"/><stop offset="1" stop-color="#fffbd0" stop-opacity="0"/></linearGradient></defs>
+<rect width="392" height="257" rx="16" fill="#030a10"/>
+<g mask="url(#m)" class="in"><rect width="392" height="257" fill="#d2c56b" fill-opacity=".85"/><rect class="scan" x="-10" width="130" height="257" fill="url(#l)"/></g>
+</svg>
